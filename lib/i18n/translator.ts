@@ -35,7 +35,6 @@ import { viVnMessages } from "./messages.vi-vn";
 import { koKrMessages } from "./messages.ko-kr";
 import { swKeMessages } from "./messages.sw-ke";
 import type { LocaleCode } from "./config";
-import type { LocaleCode } from "./config";
 
 type AnyMessages = Record<string, any>;
 
