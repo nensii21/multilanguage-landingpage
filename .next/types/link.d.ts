@@ -32,8 +32,8 @@ declare namespace __next_route_internal_types__ {
     | `/`
   type DynamicRoutes<T extends string = string> = 
     | `/${SafeSlug<T>}`
-    | `/${SafeSlug<T>}/partners`
     | `/${SafeSlug<T>}/blog/${SafeSlug<T>}`
+    | `/${SafeSlug<T>}/partners`
 
   type RouteImpl<T> = 
     | StaticRoutes
