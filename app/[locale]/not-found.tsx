@@ -1,12 +1,9 @@
 import Link from "next/link";
+import { headers } from "next/headers";
 import { normalizeLocale, fallbackLocale } from "../../lib/i18n/config";
 
-type Props = {
-  params: { locale: string };
-};
-
-export default function NotFound({ params }: Props) {
-  const locale = normalizeLocale(params.locale) ?? fallbackLocale;
+export default function NotFound() {
+  const locale = normalizeLocale(headers().get("x-foodchow-locale")) ?? fallbackLocale;
 
   return (
     <div className="min-h-screen bg-grayBg flex items-center justify-center px-4">

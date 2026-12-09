@@ -36,8 +36,17 @@ export function middleware(request: NextRequest) {
   const existingLocale = normalizeLocale(firstSegment);
 
   if (existingLocale) {
+    // Forward the route locale for Server Components such as not-found pages.
+    const requestHeaders = new Headers(request.headers);
+    requestHeaders.set("x-foodchow-locale", existingLocale);
+
+    const response = NextResponse.next({
+      request: {
+        headers: requestHeaders
+      }
+    });
+
     // Ensure lang attribute cookie is in sync.
-    const response = NextResponse.next();
     response.cookies.set(LOCALE_COOKIE, existingLocale, {
       path: "/",
       maxAge: 60 * 60 * 24 * 365
