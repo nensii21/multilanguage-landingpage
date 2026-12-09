@@ -3,7 +3,8 @@ import { headers } from "next/headers";
 import { normalizeLocale, fallbackLocale } from "../../lib/i18n/config";
 
 export default function NotFound() {
-  const locale = normalizeLocale(headers().get("x-foodchow-locale")) ?? fallbackLocale;
+  const locale =
+    normalizeLocale(headers().get("x-foodchow-locale")) ?? fallbackLocale;
 
   return (
     <div className="min-h-screen bg-grayBg flex items-center justify-center px-4">

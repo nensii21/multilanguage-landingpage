@@ -1,0 +1,1438 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://yourdomain.com/en-us</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.134Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/th-th</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.134Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/fr-fr</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.134Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/hi-in</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.134Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/ml-in</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.134Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/mr-in</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.134Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/gu-in</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.134Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/fil-ph</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/ja-jp</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/es-es</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/de-de</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/it-it</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/no-no</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/pl-pl</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/sq-al</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/id-id</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/cs-cz</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/da-dk</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/et-ee</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/fi-fi</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/el-gr</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/lt-lt</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/pt-pt</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/ro-ro</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/ru-ru</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/sl-si</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/ta-in</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/te-in</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/tr-tr</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/vi-vn</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/ar-sa</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/fa-ir</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/uk-ua</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/ko-kr</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://yourdomain.com/sw-ke</loc>
+<xhtml:link rel="alternate" hreflang="en-us" href="https://yourdomain.com/en-us" />
+<xhtml:link rel="alternate" hreflang="th-th" href="https://yourdomain.com/th-th" />
+<xhtml:link rel="alternate" hreflang="fr-fr" href="https://yourdomain.com/fr-fr" />
+<xhtml:link rel="alternate" hreflang="hi-in" href="https://yourdomain.com/hi-in" />
+<xhtml:link rel="alternate" hreflang="ml-in" href="https://yourdomain.com/ml-in" />
+<xhtml:link rel="alternate" hreflang="mr-in" href="https://yourdomain.com/mr-in" />
+<xhtml:link rel="alternate" hreflang="gu-in" href="https://yourdomain.com/gu-in" />
+<xhtml:link rel="alternate" hreflang="fil-ph" href="https://yourdomain.com/fil-ph" />
+<xhtml:link rel="alternate" hreflang="ja-jp" href="https://yourdomain.com/ja-jp" />
+<xhtml:link rel="alternate" hreflang="es-es" href="https://yourdomain.com/es-es" />
+<xhtml:link rel="alternate" hreflang="de-de" href="https://yourdomain.com/de-de" />
+<xhtml:link rel="alternate" hreflang="it-it" href="https://yourdomain.com/it-it" />
+<xhtml:link rel="alternate" hreflang="no-no" href="https://yourdomain.com/no-no" />
+<xhtml:link rel="alternate" hreflang="pl-pl" href="https://yourdomain.com/pl-pl" />
+<xhtml:link rel="alternate" hreflang="sq-al" href="https://yourdomain.com/sq-al" />
+<xhtml:link rel="alternate" hreflang="id-id" href="https://yourdomain.com/id-id" />
+<xhtml:link rel="alternate" hreflang="cs-cz" href="https://yourdomain.com/cs-cz" />
+<xhtml:link rel="alternate" hreflang="da-dk" href="https://yourdomain.com/da-dk" />
+<xhtml:link rel="alternate" hreflang="et-ee" href="https://yourdomain.com/et-ee" />
+<xhtml:link rel="alternate" hreflang="fi-fi" href="https://yourdomain.com/fi-fi" />
+<xhtml:link rel="alternate" hreflang="el-gr" href="https://yourdomain.com/el-gr" />
+<xhtml:link rel="alternate" hreflang="lt-lt" href="https://yourdomain.com/lt-lt" />
+<xhtml:link rel="alternate" hreflang="pt-pt" href="https://yourdomain.com/pt-pt" />
+<xhtml:link rel="alternate" hreflang="ro-ro" href="https://yourdomain.com/ro-ro" />
+<xhtml:link rel="alternate" hreflang="ru-ru" href="https://yourdomain.com/ru-ru" />
+<xhtml:link rel="alternate" hreflang="sl-si" href="https://yourdomain.com/sl-si" />
+<xhtml:link rel="alternate" hreflang="ta-in" href="https://yourdomain.com/ta-in" />
+<xhtml:link rel="alternate" hreflang="te-in" href="https://yourdomain.com/te-in" />
+<xhtml:link rel="alternate" hreflang="tr-tr" href="https://yourdomain.com/tr-tr" />
+<xhtml:link rel="alternate" hreflang="vi-vn" href="https://yourdomain.com/vi-vn" />
+<xhtml:link rel="alternate" hreflang="ar-sa" href="https://yourdomain.com/ar-sa" />
+<xhtml:link rel="alternate" hreflang="fa-ir" href="https://yourdomain.com/fa-ir" />
+<xhtml:link rel="alternate" hreflang="uk-ua" href="https://yourdomain.com/uk-ua" />
+<xhtml:link rel="alternate" hreflang="ko-kr" href="https://yourdomain.com/ko-kr" />
+<xhtml:link rel="alternate" hreflang="sw-ke" href="https://yourdomain.com/sw-ke" />
+<lastmod>2026-12-09T04:50:42.135Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+</urlset>
